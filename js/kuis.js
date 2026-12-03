@@ -5,7 +5,8 @@
   var JUMLAH_SOAL = 10;
   var SUMBER = {
     hiragana: "../data/hiragana.json",
-    katakana: "../data/katakana.json"
+    katakana: "../data/katakana.json",
+    kanji   : "../data/kanji-n5.json"
   };
 
   var el = {
