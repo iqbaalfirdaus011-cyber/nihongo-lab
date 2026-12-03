@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c8102e">
+  <title>Nihongo Lab</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/nav.css">
+</head>
+<body>
+
+  <header class="kepala">
+    <div class="kepala-isi">
+      <h1 class="logo">日本語 <span>Lab</span></h1>
+      <p class="sapaan" id="sapaan">Halo!</p>
+    </div>
+  </header>
+
+  <main class="konten">
+
+    <!-- Target belajar harian -->
+    <section class="kartu kartu-target" aria-labelledby="judul-target">
+      <div class="cincin" id="cincin" role="img" aria-label="Progres target harian">
+        <div class="cincin-isi">
+          <strong id="angka-hari-ini">0</strong>
+          <span>/ <span id="angka-target">10</span></span>
+        </div>
+      </div>
+      <div class="target-info">
+        <h2 id="judul-target">Target belajar hari ini</h2>
+        <p id="teks-target">Ayo mulai belajar hari ini!</p>
+        <div class="atur-target">
+          <button type="button" id="btn-kurang" aria-label="Kurangi target">−</button>
+          <span>Target: <b id="label-target">10</b> latihan</span>
+          <button type="button" id="btn-tambah" aria-label="Tambah target">+</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistik singkat -->
+    <section class="statistik" aria-label="Ringkasan progres">
+      <div class="stat">
+        <strong id="stat-streak">0</strong>
+        <span>Hari beruntun</span>
+      </div>
+      <div class="stat">
+        <strong id="stat-materi">0</strong>
+        <span>Materi selesai</span>
+      </div>
+      <div class="stat">
+        <strong id="stat-akurasi">–</strong>
+        <span>Akurasi</span>
+      </div>
+    </section>
+
+    <!-- Rekomendasi -->
+    <section>
+      <h2 class="judul-bagian">Rekomendasi untukmu</h2>
+      <div class="kartu rekomendasi">
+        <div class="rekom-huruf">あ</div>
+        <div>
+          <h3>Mulai dari Hiragana</h3>
+          <p>46 huruf dasar, langkah pertama belajar bahasa Jepang.</p>
+          <a class="lencana" href="pages/hiragana.html">Mulai belajar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar materi -->
+    <section>
+      <h2 class="judul-bagian">Materi belajar</h2>
+      <div class="menu-grid">
+        <a class="menu-item" href="pages/hiragana.html">
+          <span class="menu-ikon">あ</span>
+          <b>Hiragana</b>
+          <small>Buka</small>
+        </a>
+        <a class="menu-item" href="pages/katakana.html">
+          <span class="menu-ikon">ア</span>
+          <b>Katakana</b>
+          <small>Buka</small>
+        </a>
+        <a class="menu-item" href="pages/vocabulary.html">
+          <span class="menu-ikon">語</span>
+          <b>Vocabulary</b>
+          <small>Buka</small>
+        </a>
+        <a class="menu-item" href="pages/kanji.html">
+          <span class="menu-ikon">漢</span>
+          <b>Kanji</b>
+          <small>Buka</small>
+        </a>
+        <a class="menu-item" href="pages/grammar.html">
+          <span class="menu-ikon">文</span>
+          <b>Grammar</b>
+          <small>Buka</small>
+        </a>
+        <a class="menu-item" href="pages/quiz.html">
+          <span class="menu-ikon">試</span>
+          <b>Quiz &amp; JLPT</b>
+          <small>Buka</small>
+        </a>
+        <a class="menu-item" href="pages/progress.html">
+          <span class="menu-ikon">進</span>
+          <b>Progres</b>
+          <small>Buka</small>
+        </a>
+      </div>
+    </section>
+
+    <!-- Area uji sementara: dihapus di tahap berikutnya -->
+    <section class="kartu uji">
+      <h2>Area uji sementara</h2>
+      <p>Tombol ini hanya untuk menguji dashboard dan akan dihapus nanti.</p>
+      <div class="uji-tombol">
+        <button type="button" id="uji-benar">+1 Benar</button>
+        <button type="button" id="uji-salah">+1 Salah</button>
+        <button type="button" id="uji-reset">Reset data</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="kaki">
+    <p id="pesan">Struktur proyek belum terhubung.</p>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/nav.js" data-root="" data-aktif="beranda"></script>
+</body>
+</html>
