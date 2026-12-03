@@ -535,11 +535,11 @@
     });
 
     if (betul) {
-      el.umpan.textContent = "Benar!";
+      el.umpan.textContent = "Yeayyy Benar 😆🥳!";
     } else if (waktuHabis) {
       el.umpan.textContent = "Waktu habis. Jawabannya: " + s.jawaban;
     } else {
-      el.umpan.textContent = "Salah. Jawabannya: " + s.jawaban;
+      el.umpan.textContent = "Salah Apinaa 😑🙄. Jawabannya: " + s.jawaban;
     }
     el.umpan.className = "q-umpan " + (betul ? "benar" : "salah");
     el.bahas.textContent = s.pembahasan;

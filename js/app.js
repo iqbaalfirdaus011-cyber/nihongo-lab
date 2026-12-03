@@ -34,9 +34,9 @@ function tampilkanDashboard() {
   // Teks penyemangat
   let teks = "Ayo mulai belajar hari ini!";
   if (jumlah >= target) {
-    teks = "Target tercapai! Kerja bagus.";
+    teks = "Target tercapai! Kerja bagus Apinaa🤗🥰.";
   } else if (jumlah > 0) {
-    teks = "Sedikit lagi, " + (target - jumlah) + " latihan lagi.";
+    teks = "Ayoo Sedikit lagi Apin🤩, " + (target - jumlah) + " latihan lagi yaaa Apin🫶🏻😙.";
   }
   document.getElementById("teks-target").textContent = teks;
 
