@@ -1,0 +1,108 @@
+.vocab-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+.vocab-judul { margin: 8px 0 4px; color: #1a1a1a; }
+.vocab-sub { margin: 0 0 16px; color: #555; font-size: 0.95rem; }
+
+.vocab-kontrol {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #faf6ee;
+  padding: 8px 0 10px;
+  border-bottom: 1px solid #e6dfd0;
+}
+.vocab-kontrol input,
+.vocab-kontrol select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  font-size: 1rem;
+  border: 1px solid #cfc7b5;
+  border-radius: 10px;
+  background: #fff;
+  color: #1a1a1a;
+}
+.vocab-kontrol input:focus,
+.vocab-kontrol select:focus {
+  outline: 2px solid #c8102e;
+  outline-offset: 1px;
+}
+.vocab-filter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+.vocab-jumlah { margin: 8px 2px 0; font-size: 0.85rem; color: #555; }
+
+.vocab-daftar { display: grid; gap: 10px; margin-top: 12px; }
+
+.vocab-kartu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #e6dfd0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  animation: vocabMuncul 0.25s ease both;
+}
+@keyframes vocabMuncul {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.vocab-isi { flex: 1; min-width: 0; }
+.vocab-jepang { font-size: 1.5rem; line-height: 1.3; color: #1a1a1a; }
+.vocab-jepang small { font-size: 0.9rem; color: #c8102e; margin-left: 6px; }
+.vocab-romaji { font-size: 0.9rem; color: #777; }
+.vocab-arti { margin-top: 2px; font-weight: 600; color: #1a1a1a; }
+.vocab-meta { margin-top: 6px; display: flex; gap: 6px; flex-wrap: wrap; }
+.vocab-lencana {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f2ebdb;
+  color: #1a1a1a;
+}
+.vocab-lencana.level { background: #c8102e; color: #fff; }
+
+.vocab-suara {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #c8102e;
+  border-radius: 50%;
+  background: #fff;
+  color: #c8102e;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.vocab-suara:active { background: #c8102e; color: #fff; }
+
+.vocab-lagi {
+  display: block;
+  margin: 16px auto 0;
+  padding: 11px 20px;
+  border: 1px solid #c8102e;
+  border-radius: 10px;
+  background: #fff;
+  color: #c8102e;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.vocab-pesan {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid #e6dfd0;
+  color: #1a1a1a;
+}
+.vocab-pesan.galat { border-color: #c8102e; color: #c8102e; }
+
+@media (min-width: 600px) {
+  .vocab-filter { grid-template-columns: 200px 1fr; }
+}

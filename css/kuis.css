@@ -1,0 +1,159 @@
+/* ===== Kuis Kana (Tahap 6) ===== */
+
+.kuis-halaman {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.kuis-judul {
+  margin: 8px 0 16px;
+  font-size: 1.4rem;
+  color: #1a1a1a;
+}
+
+.kuis-kartu {
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e6dfd0;
+  border-radius: 14px;
+}
+
+.kuis-label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.kuis-pilih {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 12px;
+  font-size: 1rem;
+  color: #1a1a1a;
+  background: #faf6ee;
+  border: 1px solid #e6dfd0;
+  border-radius: 10px;
+}
+
+.kuis-tombol {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #c8102e;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.kuis-tombol:disabled {
+  background: #cfc8b8;
+  cursor: not-allowed;
+}
+
+.kuis-tombol-sekunder {
+  color: #1a1a1a;
+  background: #efe7d6;
+}
+
+.kuis-status {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #7a7466;
+}
+
+.kuis-huruf {
+  margin: 16px 0 4px;
+  text-align: center;
+  font-size: 5rem;
+  line-height: 1.2;
+  color: #1a1a1a;
+}
+
+.kuis-tanya {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #7a7466;
+}
+
+.kuis-pilihan {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.kuis-opsi {
+  min-height: 52px;
+  font-size: 1.1rem;
+  color: #1a1a1a;
+  background: #faf6ee;
+  border: 2px solid #e6dfd0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.kuis-opsi:disabled {
+  cursor: default;
+}
+
+.kuis-opsi.benar {
+  color: #ffffff;
+  background: #2e7d32;
+  border-color: #2e7d32;
+}
+
+.kuis-opsi.salah {
+  color: #ffffff;
+  background: #c8102e;
+  border-color: #c8102e;
+}
+
+.kuis-umpan {
+  min-height: 1.5em;
+  margin: 12px 0 0;
+  text-align: center;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.kuis-hasil-judul {
+  margin: 0;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.kuis-hasil-angka {
+  margin: 12px 0;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #c8102e;
+}
+
+#hasilTeks {
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.kuis-galat {
+  margin: 12px 0 0;
+  color: #c8102e;
+}
+
+/* Tautan "Mulai kuis" di halaman Hiragana/Katakana */
+.kuis-tautan {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 10px 16px;
+  font-weight: 600;
+  color: #c8102e;
+  text-decoration: none;
+  border: 2px solid #c8102e;
+  border-radius: 10px;
+}

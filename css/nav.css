@@ -1,0 +1,225 @@
+/* ===== Navigasi Nihongo Lab (Tahap 3) ===== */
+
+.nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 52px;
+  padding: 0 16px;
+  background: #faf6ee;
+  border-bottom: 1px solid #e6dfd0;
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.5px;
+  color: #c8102e;
+  text-decoration: none;
+}
+
+.nav-tombol {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  color: #1a1a1a;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(26, 26, 26, 0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.nav-overlay.buka {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav-laci {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 70;
+  width: 270px;
+  max-width: 82%;
+  padding: 16px 12px;
+  overflow-y: auto;
+  background: #faf6ee;
+  box-shadow: -4px 0 16px rgba(0, 0, 0, 0.15);
+  transform: translateX(100%);
+  transition: transform 0.25s ease;
+}
+
+.nav-laci.buka {
+  transform: translateX(0);
+}
+
+.nav-laci-kepala {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 0 6px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.nav-tutup {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  color: #1a1a1a;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.nav-daftar {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  margin-bottom: 4px;
+  padding: 0 12px;
+  border-radius: 10px;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.nav-item .nav-ikon {
+  width: 28px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.nav-item .nav-label {
+  flex: 1;
+}
+
+a.nav-item:active {
+  background: #efe7d6;
+}
+
+a.nav-item.aktif {
+  background: #c8102e;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.nav-item.nonaktif {
+  color: #9a9486;
+  cursor: not-allowed;
+}
+
+.nav-item .nav-segera {
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #ece5d4;
+  color: #7a7466;
+}
+
+
+/* ===== Tahap 13: penyempurnaan mobile (berlaku di semua halaman) ===== */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+  overflow-wrap: break-word;
+}
+
+/* Halaman tidak ikut ter-scroll saat menu terbuka */
+body.nav-terkunci {
+  overflow: hidden;
+}
+
+/* Hilangkan jeda ketuk dua kali pada tombol dan link */
+a,
+button,
+select,
+summary {
+  touch-action: manipulation;
+}
+
+/* Penanda fokus yang jelas untuk pengguna keyboard */
+:focus-visible {
+  outline: 2px solid #c8102e;
+  outline-offset: 2px;
+}
+
+/* Area ketuk minimal sekitar 44px */
+.nav-logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.atur-target button {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+}
+
+a.lencana {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  font-size: 0.8rem;
+}
+
+/* Layar berponi / berlekuk */
+.nav-bar {
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+
+.nav-laci {
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+/* Menu tertutup tidak bisa difokus / diketuk */
+.nav-laci {
+  visibility: hidden;
+  transition: transform 0.25s ease, visibility 0s linear 0.25s;
+}
+
+.nav-laci.buka {
+  visibility: visible;
+  transition: transform 0.25s ease, visibility 0s linear 0s;
+}
+
+/* Hormati pengaturan "kurangi gerakan" di perangkat */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

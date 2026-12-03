@@ -1,0 +1,162 @@
+/* ===== Halaman Kana: Hiragana & Katakana (Tahap 4) ===== */
+
+.kana-halaman {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+  color: #1a1a1a;
+}
+
+.kana-judul {
+  margin: 8px 0 4px;
+  font-size: 1.5rem;
+}
+
+.kana-judul span {
+  margin-left: 6px;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #c8102e;
+}
+
+.kana-intro {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  color: #5c5748;
+}
+
+/* Kartu detail: menempel di bawah bar navigasi saat di-scroll */
+.kana-detail {
+  position: sticky;
+  top: 52px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  background: #ffffff;
+  border: 1px solid #e6dfd0;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.kana-detail-huruf {
+  min-width: 72px;
+  font-size: 3.2rem;
+  line-height: 1;
+  text-align: center;
+  color: #c8102e;
+}
+
+.kana-detail-info {
+  flex: 1;
+}
+
+.kana-detail-romaji {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.kana-detail-ket {
+  font-size: 0.85rem;
+  color: #7a7466;
+}
+
+.kana-suara {
+  min-height: 44px;
+  padding: 0 14px;
+  border: none;
+  border-radius: 10px;
+  background: #c8102e;
+  color: #ffffff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.kana-suara:disabled {
+  background: #cfc8b8;
+  cursor: not-allowed;
+}
+
+/* Tab kategori */
+.kana-tab {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  overflow-x: auto;
+}
+
+.kana-tab button {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #d9d1bd;
+  border-radius: 999px;
+  background: transparent;
+  color: #1a1a1a;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.kana-tab button.aktif {
+  background: #1a1a1a;
+  border-color: #1a1a1a;
+  color: #ffffff;
+}
+
+/* Grid huruf */
+.kana-baris {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.kana-baris.kolom-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.kana-kartu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: 6px 0;
+  border: 1px solid #e6dfd0;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.kana-kartu:active {
+  transform: scale(0.95);
+}
+
+.kana-kartu.terpilih {
+  border-color: #c8102e;
+  background: #fdecee;
+}
+
+.kana-huruf {
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.kana-romaji {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: #7a7466;
+}
+
+.kana-galat {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fdecee;
+  color: #8a0c20;
+  font-size: 0.95rem;
+}

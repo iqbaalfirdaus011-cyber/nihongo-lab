@@ -1,0 +1,60 @@
+/* ===== Progres Belajar (Tahap 12) ===== */
+
+.p-wrap { max-width: 560px; margin: 0 auto; padding: 16px 16px 48px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.p-wrap [hidden] { display: none !important; }
+
+.p-judul { margin: 8px 0 0; font-size: 1.4rem; color: #1a1a1a; }
+.p-sub { margin: 0 0 10px; font-size: 1.05rem; color: #1a1a1a; }
+.p-ket { margin: 0 0 12px; font-size: 0.85rem; line-height: 1.5; color: #7a7466; }
+.p-galat { margin: 8px 0 0; font-size: 0.9rem; color: #c8102e; }
+.p-kosong { padding: 6px 0; font-size: 0.9rem; color: #7a7466; }
+
+/* ----- Grafik 7 hari ----- */
+.p-grafik { display: flex; align-items: flex-end; gap: 6px; padding-top: 6px; }
+.p-kolom { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.p-nilai { min-height: 1.2em; font-size: 0.8rem; color: #7a7466; }
+.p-batang {
+  width: 70%; max-width: 38px; display: flex; flex-direction: column;
+  border-radius: 6px 6px 0 0; overflow: hidden;
+}
+.p-batang.kosong { background: #e6dfd0; border-radius: 3px; }
+.p-batang .p-benar { background: #2e7d32; }
+.p-batang .p-salah { background: #c8102e; }
+.p-hari { margin-top: 6px; font-size: 0.8rem; color: #7a7466; }
+.p-hari.hariini { font-weight: 700; color: #c8102e; }
+
+.p-legenda { margin: 12px 0 0; font-size: 0.8rem; color: #7a7466; }
+.p-kotak { display: inline-block; width: 10px; height: 10px; margin: 0 4px 0 8px; border-radius: 2px; }
+.p-kotak.p-benar { background: #2e7d32; }
+.p-kotak.p-salah { background: #c8102e; }
+
+/* ----- Materi dikuasai ----- */
+.p-materi, .p-ulang, .p-riwayat { list-style: none; margin: 0; padding: 0; }
+.p-materi li { margin-bottom: 12px; }
+.p-baris { display: flex; justify-content: space-between; font-size: 0.95rem; color: #1a1a1a; }
+.p-bar { height: 8px; margin-top: 4px; background: #efe7d6; border-radius: 999px; overflow: hidden; }
+.p-bar-isi { height: 100%; width: 0; background: #c8102e; }
+
+/* ----- Perlu diulang ----- */
+.p-ulang li {
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 8px 0; border-bottom: 1px solid #efe7d6; font-size: 0.9rem; color: #1a1a1a;
+}
+.p-ulang li:last-child { border-bottom: none; }
+.p-u-label { min-width: 2.4em; font-size: 1.3rem; }
+.p-u-arti { flex: 1; }
+.p-u-skor { font-size: 0.8rem; color: #7a7466; white-space: nowrap; }
+
+/* ----- Riwayat ----- */
+.p-riwayat li { padding: 8px 0; border-bottom: 1px solid #efe7d6; font-size: 0.9rem; color: #1a1a1a; }
+.p-riwayat li:last-child { border-bottom: none; }
+.p-r-tgl { font-weight: 600; }
+.p-r-isi { color: #7a7466; }
+.p-r-benar { color: #2e7d32; }
+.p-r-salah { color: #c8102e; }
+
+/* ----- Tombol hapus ----- */
+.p-reset {
+  min-height: 44px; padding: 0 16px; font-family: inherit; font-size: 0.9rem;
+  color: #c8102e; background: none; border: 1px solid #c8102e; border-radius: 10px; cursor: pointer;
+}

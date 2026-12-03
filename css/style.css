@@ -1,0 +1,317 @@
+:root {
+  --gading: #faf6ee;
+  --merah: #c8102e;
+  --hitam: #1a1a1a;
+  --abu: #6b6560;
+  --garis: #e8e0d0;
+  --kartu: #ffffff;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--gading);
+  color: var(--hitam);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ===== Kepala halaman ===== */
+.kepala {
+  background-color: var(--merah);
+  color: #ffffff;
+  padding: 28px 16px 36px;
+}
+
+.kepala-isi {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.logo span {
+  font-weight: 400;
+}
+
+.sapaan {
+  margin-top: 4px;
+  opacity: 0.9;
+}
+
+/* ===== Isi halaman ===== */
+.konten {
+  max-width: 720px;
+  margin: -20px auto 0;
+  padding: 0 16px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.judul-bagian {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.kartu {
+  background-color: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 18px;
+  animation: muncul 0.4s ease both;
+}
+
+@keyframes muncul {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Target harian ===== */
+.kartu-target {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.cincin {
+  --persen: 0;
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: conic-gradient(var(--merah) calc(var(--persen) * 1%), var(--garis) 0);
+  display: grid;
+  place-items: center;
+}
+
+.cincin-isi {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background-color: var(--kartu);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.cincin-isi strong {
+  font-size: 1.6rem;
+  color: var(--merah);
+}
+
+.cincin-isi span {
+  font-size: 0.8rem;
+  color: var(--abu);
+}
+
+.target-info h2 {
+  font-size: 1.05rem;
+}
+
+.target-info p {
+  color: var(--abu);
+  font-size: 0.9rem;
+  margin: 2px 0 10px;
+}
+
+.atur-target {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.atur-target button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--garis);
+  background-color: var(--gading);
+  color: var(--hitam);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.atur-target button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ===== Statistik ===== */
+.statistik {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.stat {
+  background-color: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.5rem;
+  color: var(--merah);
+}
+
+.stat span {
+  font-size: 0.78rem;
+  color: var(--abu);
+}
+
+/* ===== Rekomendasi ===== */
+.rekomendasi {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rekom-huruf {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background-color: var(--hitam);
+  color: var(--gading);
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+}
+
+.rekomendasi h3 {
+  font-size: 1rem;
+}
+
+.rekomendasi p {
+  font-size: 0.88rem;
+  color: var(--abu);
+  margin: 2px 0 6px;
+}
+
+.lencana {
+  display: inline-block;
+  font-size: 0.72rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background-color: var(--gading);
+  border: 1px solid var(--garis);
+  color: var(--abu);
+}
+
+/* ===== Menu materi ===== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.menu-item {
+  background-color: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 16px 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.menu-item:last-child:nth-child(odd) {
+  grid-column: span 2;
+}
+
+.menu-ikon {
+  font-size: 1.8rem;
+  color: var(--merah);
+  line-height: 1.2;
+}
+
+.menu-item small {
+  font-size: 0.72rem;
+  color: var(--abu);
+}
+
+.menu-item.nonaktif {
+  opacity: 0.7;
+}
+
+/* ===== Area uji sementara ===== */
+.uji {
+  border-style: dashed;
+}
+
+.uji h2 {
+  font-size: 0.95rem;
+}
+
+.uji p {
+  font-size: 0.82rem;
+  color: var(--abu);
+  margin: 2px 0 12px;
+}
+
+.uji-tombol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.uji-tombol button {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--garis);
+  background-color: var(--gading);
+  color: var(--hitam);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* ===== Kaki halaman ===== */
+.kaki {
+  text-align: center;
+  padding: 16px;
+  font-size: 0.78rem;
+  color: var(--abu);
+}
+
+/* ===== Layar lebih lebar (tablet/desktop) ===== */
+@media (min-width: 640px) {
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .menu-item:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+}
+
+/* Hormati pengguna yang mematikan animasi */
+@media (prefers-reduced-motion: reduce) {
+  .kartu {
+    animation: none;
+  }
+}
+/* Tahap 6: kotak menu dan lencana sebagai link */
+a.menu-item,
+a.lencana {
+  text-decoration: none;
+  color: inherit;
+}
