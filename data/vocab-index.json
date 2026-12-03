@@ -1,0 +1,20 @@
+{
+  "level": [
+    {"id": "n5", "nama": "N5", "file": "vocab-n5.json", "siap": true},
+    {"id": "n4", "nama": "N4", "file": "vocab-n4.json", "siap": false},
+    {"id": "n3", "nama": "N3", "file": "vocab-n3.json", "siap": false},
+    {"id": "n2", "nama": "N2", "file": "vocab-n2.json", "siap": false},
+    {"id": "n1", "nama": "N1", "file": "vocab-n1.json", "siap": false}
+  ],
+  "kategori": {
+    "alam": "Alam",
+    "hewan": "Hewan",
+    "orang": "Orang",
+    "makanan": "Makanan",
+    "tempat": "Tempat",
+    "benda": "Benda",
+    "waktu": "Waktu",
+    "kata-kerja": "Kata kerja",
+    "kata-sifat": "Kata sifat"
+  }
+}
