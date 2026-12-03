@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grammar - Nihongo Lab</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/grammar.css">
+</head>
+<body>
+  <main class="gram-wrap">
+    <h1 class="gram-judul">Grammar <span lang="ja">文法</span></h1>
+    <p class="gram-sub">Ketuk sebuah pola untuk membuka penjelasan dan contoh kalimatnya.</p>
+
+    <div class="gram-kontrol">
+      <input id="gCari" type="search" placeholder="Cari pola, kata, atau arti..." autocomplete="off">
+      <select id="gKategori" aria-label="Filter kategori"></select>
+      <p id="gJumlah" class="gram-jumlah" aria-live="polite">Memuat...</p>
+    </div>
+
+    <div id="gDaftar" class="gram-daftar"></div>
+    <p id="gPesan" class="gram-pesan" hidden></p>
+  </main>
+
+  <script src="../js/nav.js" data-root="../" data-aktif="grammar"></script>
+  <script src="../js/grammar.js"></script>
+</body>
+</html>

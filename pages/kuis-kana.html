@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuis Kana - Nihongo Lab</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/kuis.css">
+</head>
+<body>
+
+  <main class="kuis-halaman" id="kuisHalaman">
+    <h1 class="kuis-judul">Kuis Kana</h1>
+
+    <!-- Layar 1: pengaturan -->
+    <section class="kuis-kartu" id="kuisSiap">
+      <label class="kuis-label" for="pilihJenis">Jenis huruf</label>
+      <select class="kuis-pilih" id="pilihJenis">
+        <option value="hiragana">Hiragana (ひらがな)</option>
+        <option value="katakana">Katakana (カタカナ)</option>
+      </select>
+
+      <label class="kuis-label" for="pilihKategori">Cakupan</label>
+      <select class="kuis-pilih" id="pilihKategori" disabled>
+        <option>Memuat...</option>
+      </select>
+
+      <button class="kuis-tombol" id="tombolMulai" type="button" disabled>Mulai kuis</button>
+      <p class="kuis-galat" id="kuisGalat" hidden></p>
+    </section>
+
+    <!-- Layar 2: soal -->
+    <section class="kuis-kartu" id="kuisMain" hidden>
+      <div class="kuis-status">
+        <span id="kuisNomor">Soal 1 / 10</span>
+        <span id="kuisSkor">Benar: 0</span>
+      </div>
+      <div class="kuis-huruf" id="kuisHuruf" lang="ja">あ</div>
+      <p class="kuis-tanya">Apa cara bacanya?</p>
+      <div class="kuis-pilihan" id="kuisPilihan"></div>
+      <p class="kuis-umpan" id="kuisUmpan" aria-live="polite"></p>
+      <button class="kuis-tombol" id="tombolLanjut" type="button" hidden>Soal berikutnya</button>
+    </section>
+
+    <!-- Layar 3: hasil -->
+    <section class="kuis-kartu" id="kuisHasil" hidden>
+      <h2 class="kuis-hasil-judul">Kuis selesai</h2>
+      <div class="kuis-hasil-angka" id="hasilAngka">0 / 10</div>
+      <p id="hasilTeks"></p>
+      <button class="kuis-tombol" id="tombolUlang" type="button">Main lagi</button>
+      <button class="kuis-tombol kuis-tombol-sekunder" id="tombolPengaturan" type="button">Ubah pengaturan</button>
+    </section>
+  </main>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/nav.js" data-root="../" data-aktif="kuis-kana"></script>
+  <script src="../js/kuis.js"></script>
+</body>
+</html>

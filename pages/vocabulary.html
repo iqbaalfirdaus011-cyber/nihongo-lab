@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kosakata - NIHONGO LAB</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/vocab.css">
+</head>
+<body>
+  <main class="vocab-wrap">
+    <h1 class="vocab-judul">Kosakata</h1>
+    <p class="vocab-sub">Cari kata, saring menurut level dan kategori, lalu dengarkan bunyinya.</p>
+
+    <div class="vocab-kontrol">
+      <input id="vCari" type="search" placeholder="Cari kanji, kana, romaji, atau arti..." autocomplete="off">
+      <div class="vocab-filter">
+        <select id="vLevel" aria-label="Filter level"></select>
+        <select id="vKategori" aria-label="Filter kategori"></select>
+      </div>
+      <p id="vJumlah" class="vocab-jumlah" aria-live="polite">Memuat...</p>
+    </div>
+
+    <div id="vDaftar" class="vocab-daftar"></div>
+    <button id="vLagi" class="vocab-lagi" type="button" hidden>Tampilkan lebih banyak</button>
+    <p id="vPesan" class="vocab-pesan" hidden></p>
+  </main>
+
+  <script src="../js/nav.js" data-root="../" data-aktif="kosakata"></script>
+  <script src="../js/vocab.js"></script>
+</body>
+</html>

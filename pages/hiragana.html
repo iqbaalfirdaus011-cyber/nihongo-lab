@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiragana - Nihongo Lab</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/kana.css">
+    <link rel="stylesheet" href="../css/kuis.css">
+</head>
+<body>
+
+  <main class="kana-halaman" id="kanaHalaman"
+        data-sumber="../data/hiragana.json" data-bahasa="ja-JP">
+
+    <h1 class="kana-judul">Hiragana <span lang="ja">ひらがな</span></h1>
+    <p class="kana-intro">Ketuk sebuah huruf untuk melihat cara bacanya.</p>
+        <a class="kuis-tautan" href="kuis-kana.html?jenis=hiragana">Mulai kuis Hiragana</a>
+
+    <section class="kana-detail" aria-live="polite">
+      <div class="kana-detail-huruf" id="detailHuruf" lang="ja">？</div>
+      <div class="kana-detail-info">
+        <div class="kana-detail-romaji" id="detailRomaji">Pilih huruf</div>
+        <div class="kana-detail-ket" id="detailKet">Ketuk salah satu kotak di bawah</div>
+      </div>
+      <button class="kana-suara" id="tombolSuara" type="button" disabled>🔊 Dengarkan</button>
+    </section>
+
+    <div class="kana-tab" id="kanaTab" role="tablist"></div>
+    <div id="kanaGrid" lang="ja">Memuat huruf...</div>
+    <p class="kana-galat" id="kanaGalat" hidden></p>
+  </main>
+
+  <script src="../js/nav.js" data-root="../" data-aktif="hiragana"></script>
+  <script src="../js/kana.js"></script>
+</body>
+</html>

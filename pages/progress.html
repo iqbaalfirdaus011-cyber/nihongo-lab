@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progres Belajar - Nihongo Lab</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/progress.css">
+</head>
+<body>
+  <main class="p-wrap">
+    <h1 class="p-judul">Progres Belajar <span lang="ja">進捗</span></h1>
+
+    <!-- Target hari ini -->
+    <section class="kartu kartu-target" aria-labelledby="pJudulTarget">
+      <div class="cincin" id="pCincin" role="img" aria-label="Progres target harian">
+        <div class="cincin-isi">
+          <strong id="pHariIni">0</strong>
+          <span>/ <span id="pTarget">10</span></span>
+        </div>
+      </div>
+      <div class="target-info">
+        <h2 id="pJudulTarget">Target belajar hari ini</h2>
+        <p id="pTeksTarget">Ayo mulai belajar hari ini!</p>
+        <div class="atur-target">
+          <button type="button" id="pKurang" aria-label="Kurangi target">−</button>
+          <span>Target: <b id="pLabelTarget">10</b> latihan</span>
+          <button type="button" id="pTambah" aria-label="Tambah target">+</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Streak dan akurasi -->
+    <section class="statistik" aria-label="Streak dan akurasi">
+      <div class="stat"><strong id="pStreak">0</strong><span>Hari beruntun</span></div>
+      <div class="stat"><strong id="pTerpanjang">0</strong><span>Terpanjang</span></div>
+      <div class="stat"><strong id="pAkurasi">–</strong><span>Akurasi</span></div>
+    </section>
+
+    <!-- Jumlah jawaban -->
+    <section class="statistik" aria-label="Jumlah jawaban">
+      <div class="stat"><strong id="pTotal">0</strong><span>Total jawaban</span></div>
+      <div class="stat"><strong id="pBenar">0</strong><span>Benar</span></div>
+      <div class="stat"><strong id="pSalah">0</strong><span>Salah</span></div>
+    </section>
+
+    <!-- Grafik 7 hari -->
+    <section class="kartu">
+      <h2 class="p-sub">7 hari terakhir</h2>
+      <div class="p-grafik" id="pGrafik"></div>
+      <p class="p-legenda">
+        <span class="p-kotak p-benar"></span> Benar
+        <span class="p-kotak p-salah"></span> Salah
+      </p>
+    </section>
+
+    <!-- Materi dikuasai -->
+    <section class="kartu">
+      <h2 class="p-sub">Materi dikuasai</h2>
+      <p class="p-ket">Materi dihitung dikuasai setelah dijawab benar minimal 2 kali di kuis, dan jumlah benarnya lebih banyak daripada salahnya.</p>
+      <ul class="p-materi" id="pMateri"></ul>
+      <p class="p-galat" id="pMateriGalat" hidden></p>
+    </section>
+
+    <!-- Perlu diulang -->
+    <section class="kartu">
+      <h2 class="p-sub">Perlu diulang</h2>
+      <ul class="p-ulang" id="pUlang"></ul>
+    </section>
+
+    <!-- Riwayat -->
+    <section class="kartu">
+      <h2 class="p-sub">Riwayat belajar</h2>
+      <ul class="p-riwayat" id="pRiwayat"></ul>
+    </section>
+
+    <button class="p-reset" id="pReset" type="button">Hapus semua progres</button>
+  </main>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/nav.js" data-root="../" data-aktif="progres"></script>
+  <script src="../js/progress.js"></script>
+</body>
+</html>

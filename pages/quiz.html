@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuis JLPT - Nihongo Lab</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/quiz.css">
+</head>
+<body>
+  <main class="q-wrap">
+    <h1 class="q-judul">Kuis JLPT <span lang="ja">試験</span></h1>
+
+    <!-- Layar 1: pengaturan -->
+    <section class="q-kartu" id="qSiap">
+      <label class="q-label" for="qMode">Mode</label>
+      <select class="q-pilih" id="qMode">
+        <option value="latihan">Latihan (langsung dibahas)</option>
+        <option value="simulasi">Simulasi ujian JLPT</option>
+      </select>
+
+      <div id="qLevelWrap" hidden>
+        <label class="q-label" for="qLevel">Level</label>
+        <select class="q-pilih" id="qLevel"></select>
+      </div>
+
+      <div id="qBagianWrap">
+        <label class="q-label" for="qBagian">Bagian</label>
+        <select class="q-pilih" id="qBagian">
+          <option value="campuran">Campuran</option>
+          <option value="kosakata">Kosakata</option>
+          <option value="kanji">Kanji</option>
+          <option value="grammar">Grammar</option>
+        </select>
+      </div>
+
+      <div id="qJumlahWrap">
+        <label class="q-label" for="qJumlah">Jumlah soal</label>
+        <select class="q-pilih" id="qJumlah">
+          <option value="10">10 soal</option>
+          <option value="20">20 soal</option>
+          <option value="30">30 soal</option>
+        </select>
+      </div>
+
+      <label class="q-label" for="qTimer" id="qTimerLabel">Timer per soal</label>
+      <select class="q-pilih" id="qTimer"></select>
+
+      <p class="q-info" id="qInfo"></p>
+      <button class="q-tombol" id="qMulai" type="button" disabled>Mulai</button>
+      <p class="q-galat" id="qGalat" hidden></p>
+    </section>
+
+    <!-- Layar 2: soal -->
+    <section class="q-kartu" id="qMain" hidden>
+      <div class="q-status">
+        <span id="qNomor">Soal 1 / 10</span>
+        <span id="qSkor">Benar: 0</span>
+        <span class="q-waktu" id="qWaktu" hidden>00:00</span>
+      </div>
+      <div class="q-bar"><div class="q-bar-isi" id="qBar"></div></div>
+
+      <p class="q-jenis" id="qJenis"></p>
+      <p class="q-tanya" id="qTanya"></p>
+      <div class="q-tampil" id="qTampil" lang="ja"></div>
+      <p class="q-kecil" id="qKecil" hidden></p>
+
+      <div class="q-pilihan" id="qPilihan"></div>
+      <p class="q-umpan" id="qUmpan" aria-live="polite"></p>
+      <p class="q-bahas" id="qBahas" hidden></p>
+
+      <div class="q-aksi">
+        <button class="q-tombol q-tombol-sekunder" id="qKembali" type="button" hidden>Sebelumnya</button>
+        <button class="q-tombol" id="qLanjut" type="button" hidden>Berikutnya</button>
+      </div>
+      <button class="q-batal" id="qBatal" type="button">Hentikan kuis</button>
+    </section>
+
+    <!-- Layar 3: hasil -->
+    <section class="q-kartu" id="qHasil" hidden>
+      <h2 class="q-hasil-judul" id="qHasilJudul">Kuis selesai</h2>
+      <div class="q-hasil-angka" id="qHasilAngka">0 / 0</div>
+      <p class="q-hasil-persen" id="qHasilPersen"></p>
+      <p class="q-hasil-teks" id="qHasilTeks"></p>
+      <ul class="q-rincian" id="qRincian"></ul>
+      <p class="q-catatan" id="qHasilCatatan" hidden></p>
+
+      <button class="q-tombol" id="qUlang" type="button">Ulangi</button>
+      <button class="q-tombol q-tombol-sekunder" id="qUbah" type="button">Ubah pengaturan</button>
+
+      <details class="q-ulas" id="qUlasDetail">
+        <summary>Lihat pembahasan semua soal</summary>
+        <label class="q-cek">
+          <input type="checkbox" id="qSalahSaja"> Tampilkan yang salah saja
+        </label>
+        <ul class="q-ulas-daftar" id="qUlasan"></ul>
+      </details>
+    </section>
+  </main>
+  <script src="../js/storage.js"></script>
+  <script src="../js/nav.js" data-root="../" data-aktif="kuis"></script>
+  <script src="../js/quiz.js"></script>
+</body>
+</html>

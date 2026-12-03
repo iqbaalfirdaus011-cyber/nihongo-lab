@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanji - Nihongo Lab</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/kanji.css">
+</head>
+<body>
+  <main class="kanji-wrap">
+    <h1 class="kanji-judul">Kanji <span lang="ja">漢字</span></h1>
+    <p class="kanji-sub">Ketuk sebuah kanji untuk melihat cara baca, jumlah goresan, dan contoh kata.</p>
+
+    <div class="kanji-kontrol">
+      <input id="kCari" type="search" placeholder="Cari kanji, arti, atau cara baca..." autocomplete="off">
+      <select id="kKategori" aria-label="Filter kategori"></select>
+      <p id="kJumlah" class="kanji-jumlah" aria-live="polite">Memuat...</p>
+    </div>
+
+    <div id="kGrid" class="kanji-grid" lang="ja"></div>
+    <p id="kPesan" class="kanji-pesan" hidden></p>
+  </main>
+
+  <div id="kOverlay" class="kanji-overlay" hidden></div>
+  <section id="kDetail" class="kanji-detail" role="dialog" aria-modal="true" aria-label="Detail kanji" hidden>
+    <button id="kTutup" class="kanji-tutup" type="button" aria-label="Tutup">&#10005;</button>
+    <div class="kanji-detail-atas">
+      <div id="dKanji" class="kanji-besar" lang="ja"></div>
+      <div>
+        <div id="dArti" class="kanji-arti"></div>
+        <div id="dGoresan" class="kanji-goresan"></div>
+      </div>
+    </div>
+    <dl class="kanji-baca">
+      <dt>On'yomi</dt><dd id="dOn" lang="ja"></dd>
+      <dt>Kun'yomi</dt><dd id="dKun" lang="ja"></dd>
+    </dl>
+    <h2 class="kanji-contoh-judul">Contoh kata</h2>
+    <ul id="dContoh" class="kanji-contoh"></ul>
+  </section>
+
+  <script src="../js/nav.js" data-root="../" data-aktif="kanji"></script>
+  <script src="../js/kanji.js"></script>
+</body>
+</html>
