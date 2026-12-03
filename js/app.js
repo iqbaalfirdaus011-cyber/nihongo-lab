@@ -3,11 +3,13 @@ function tampilkanSapaan() {
   let sapaan = "Selamat malam";
 
   if (jam >= 4 && jam < 11) {
-    sapaan = "Selamat pagi";
+    sapaan = "Selamat pagi Apinaa🌷🥰 ";
   } else if (jam >= 11 && jam < 15) {
-    sapaan = "Selamat siang";
+    sapaan = "Selamat siang Apinaa😙✨";
   } else if (jam >= 15 && jam < 18) {
-    sapaan = "Selamat sore";
+    sapaan = "Selamat sore Apinaa🫶🏻💗";
+  } else if (jam >= 18 && jam < 4) {
+    sapaan = "Selamat malam Apinaa🤗🌙";
   }
 
   document.getElementById("sapaan").textContent =
